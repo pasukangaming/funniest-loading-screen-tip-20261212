@@ -1,0 +1,5 @@
+node_modules/
+output/
+.makefun-output/
+*.log
+.DS_Store
